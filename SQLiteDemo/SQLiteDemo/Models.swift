@@ -9,7 +9,6 @@ import Foundation
 
 class Person
 {
-      
     var name: String = ""
     var age: Int = 0
     var id: Int = 0
@@ -20,8 +19,6 @@ class Person
         self.name = name
         self.age = age
     }
-    
-    
 }
 
 
